@@ -1,0 +1,183 @@
+/* Element selectors */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #faf9ff;
+    color: #29214d;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #29214d;
+    padding: 15px 25px;
+    color: white;
+}
+
+nav {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+nav a:hover {
+    color: #cfc2ff;
+}
+
+main {
+    max-width: 850px;
+    margin: auto;
+}
+
+h1, h2, p {
+    margin-top: 0;
+}
+
+footer {
+    background-color: #29214d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Class selectors */
+
+.logo {
+    margin: 0;
+    font-size: 22px;
+}
+
+.hero {
+    text-align: center;
+    background-color: #f1efff;
+    padding: 40px 20px;
+}
+
+.profile-pic {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #6554c0;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #6554c0;
+    font-weight: bold;
+}
+
+.content-card {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border: 1px solid #e1dcf5;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.interests {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+.interests li {
+    background-color: #eae4ff;
+    color: #53439b;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* ID selectors */
+
+#about {
+    border-left: 5px solid #6554c0;
+}
+
+#contact {
+    border-top: 4px solid #6554c0;
+}
+
+/* Form styling */
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #b9b2d0;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+button {
+    background-color: #6554c0;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #4c3c9e;
+}
+
+/* Mobile responsive styling */
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .content-card {
+        margin: 12px;
+        padding: 18px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
